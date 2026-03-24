@@ -1,3 +1,6 @@
 [submodule "k8s"]
 	path = k8s
 	url = https://github.com/Shirisha-Kodari/terraform-aws-eks.git
+[submodule "k8-roboshop"]
+	path = k8-roboshop
+	url = https://github.com/Shirisha-Kodari/k8-roboshop.git
